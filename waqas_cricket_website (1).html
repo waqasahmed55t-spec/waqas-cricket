@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Waqas Cricket | Home</title>
+<style>
+:root{--bg:#07150f;--panel:#10251a;--green:#16c784;--muted:#a8b8ae;--white:#f4fff8;--gold:#f5c451}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,sans-serif}
+header{padding:18px 5%;display:flex;align-items:center;justify-content:space-between;background:#0b1e14;border-bottom:1px solid #1b3c2a;position:sticky;top:0;z-index:2}
+.logo{font-size:22px;font-weight:900;letter-spacing:1px}.logo span{color:var(--green)}
+nav{display:flex;gap:18px}nav a{color:#d8e9df;text-decoration:none;font-size:14px}
+.hero{padding:56px 5%;background:linear-gradient(115deg,#0e3a26,#07150f 70%);display:grid;grid-template-columns:1.2fr .8fr;gap:25px;align-items:center}
+.kicker{color:var(--green);font-weight:bold;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+h1{font-size:clamp(34px,6vw,62px);line-height:1.02;margin:12px 0}.hero p{color:#c0d0c6;line-height:1.6;max-width:520px}
+.cta{display:inline-block;background:var(--green);color:#062014;padding:12px 18px;border-radius:9px;text-decoration:none;font-weight:bold;margin-top:12px}
+.ball{font-size:clamp(100px,20vw,190px);text-align:center;filter:drop-shadow(0 15px 25px #0008)}
+main{padding:30px 5%;max-width:1200px;margin:auto}.section-title{display:flex;justify-content:space-between;align-items:center;margin:0 0 16px}.section-title h2{font-size:22px;margin:0}.tag{color:var(--green);font-size:12px;font-weight:bold}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:var(--panel);border:1px solid #1d3d2b;border-radius:14px;padding:18px}
+.live{color:#ff7777;font-size:11px;font-weight:bold;letter-spacing:1px}.match{margin-top:12px;color:var(--muted);font-size:13px}.teams{display:flex;justify-content:space-between;align-items:center;margin:16px 0;font-weight:bold}.score{font-size:19px}.vs{color:var(--gold);font-size:12px}.note{font-size:12px;color:var(--muted);line-height:1.5}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}.list{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid #254333}.list:last-child{border:0}.player{font-weight:bold}.sub{font-size:12px;color:var(--muted);margin-top:4px}
+footer{text-align:center;padding:25px;color:var(--muted);border-top:1px solid #1b3c2a;margin-top:35px;font-size:13px}
+@media(max-width:700px){nav{gap:10px}nav a{font-size:12px}.hero{grid-template-columns:1fr;padding:40px 6%}.ball{display:none}.cards{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}header{padding:15px 5%}.logo{font-size:18px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">WAQAS <span>CRICKET</span></div>
+  <nav><a href="#home">Home</a><a href="#scores">Scores</a><a href="#teams">Teams</a><a href="#news">News</a></nav>
+</header>
+<section class="hero" id="home">
+  <div><div class="kicker">Your cricket destination</div>
+    <h1>THE GAME.<br><span style="color:var(--green)">THE PASSION.</span></h1>
+    <p>Welcome to Waqas Cricket — your place for match updates, teams, player profiles and cricket stories.</p>
+    <a class="cta" href="#scores">Explore matches ↓</a>
+  </div>
+  <div class="ball" aria-label="Cricket">🏏</div>
+</section>
+<main>
+  <section id="scores">
+    <div class="section-title"><h2>Match Centre</h2><span class="tag">DEMO SCORES</span></div>
+    <div class="cards">
+      <article class="card"><span class="live">● SAMPLE MATCH</span><div class="match">T20 • Example fixture</div><div class="teams"><span>Pakistan</span><span class="score">156/5</span></div><div class="teams"><span>India</span><span class="score">—</span></div><p class="note">Demo content only. Not a live score.</p></article>
+      <article class="card"><span class="live" style="color:var(--gold)">UPCOMING</span><div class="match">ODI • Example fixture</div><div class="teams"><span>Australia</span><span class="vs">VS</span><span>England</span></div><p class="note">Match date and score will be added when verified.</p></article>
+      <article class="card"><span class="live" style="color:var(--gold)">UPCOMING</span><div class="match">T20 • Example fixture</div><div class="teams"><span>Pakistan</span><span class="vs">VS</span><span>New Zealand</span></div><p class="note">Match date and score will be added when verified.</p></article>
+    </div>
+  </section>
+  <div class="grid2">
+    <section id="teams" class="card"><div class="section-title"><h2>Popular Teams</h2></div>
+      <div class="list"><span>🇵🇰 Pakistan</span><span class="tag">PAK</span></div>
+      <div class="list"><span>🇮🇳 India</span><span class="tag">IND</span></div>
+      <div class="list"><span>🇦🇺 Australia</span><span class="tag">AUS</span></div>
+      <div class="list"><span>🏴 England</span><span class="tag">ENG</span></div>
+    </section>
+    <section id="news" class="card"><div class="section-title"><h2>Cricket News</h2></div>
+      <div class="list"><div><div class="player">Latest match updates</div><div class="sub">Add verified cricket headlines here.</div></div>📰</div>
+      <div class="list"><div><div class="player">Player spotlight</div><div class="sub">Profiles, records and achievements.</div></div>⭐</div>
+      <div class="list"><div><div class="player">Tournament watch</div><div class="sub">Fixtures and tournament information.</div></div>🏆</div>
+    </section>
+  </div>
+</main>
+<footer>© 2026 Waqas Cricket • Made with passion for cricket 🏏</footer>
+</body>
+</html>
